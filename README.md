@@ -79,13 +79,13 @@ python cafe_sales_analysis.py
 
 The code saves these charts to the project folder.
 
-![Top 5 items by revenue](bar_top_items.png)
+![Top 5 items by revenue](bar.png)
 
-![Monthly sales](line_monthly_sales.png)
+![Monthly sales](line.png)
 
-![Payment modes](pie_payment_modes.png)
+![Payment modes](pie.png)
 
-![Distribution of ratings](hist_ratings.png)
+![Distribution of ratings](hist.png)
 
 ## Recommendations
 
